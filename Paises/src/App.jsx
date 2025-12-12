@@ -32,7 +32,6 @@ function App()
             <h1 className="text-center mb-5 tituloCute">Países del Mundo ♡</h1>
             <div className="row justify-content-center">
                 {paises.map((pais) => (
-                    // ¡Usamos pais.name.common como key!
                     <div className="col-lg-3 col-md-4 col-sm-6 mb-4 d-flex" key={pais.name.common}>
                         <TarjetaPais pais={pais} />
                     </div>
